@@ -3,7 +3,7 @@
 A static, three-language (Kazakh / Russian / English), responsive personal website.
 Built with an AI coding assistant (vibe coding) and documented from requirements to launch.
 
-- **Live site:** TODO: https://YOUR-SUBDOMAIN.infinityfreeapp.com
+- **Live site:** TODO: (https://yenlikaman134.infinityfreeapp.com/)
 - **Stack:** HTML5, CSS3 (no framework), vanilla JavaScript. No build step, no dependencies, no cookies, no trackers.
 - **Hosting:** InfinityFree free subdomain, HTTPS.
 
