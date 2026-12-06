@@ -1,0 +1,15 @@
+%% Sequence diagram — switching the language
+sequenceDiagram
+  actor U as Visitor
+  participant B as Browser (index.html)
+  participant M as main.js
+  participant D as i18n.js (window.I18N)
+  participant S as localStorage
+  U->>B: clicks "ҚАЗ"
+  B->>M: click event (data-lang="kk")
+  M->>D: read I18N.kk
+  M->>B: set <html lang="kk">, title, meta description
+  M->>B: replace text of every [data-i18n] and [data-list]
+  M->>B: history.replaceState(?lang=kk#section)
+  M->>S: setItem("site-lang","kk") (try/catch)
+  B-->>U: page shown in Kazakh, same scroll position

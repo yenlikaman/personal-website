@@ -1,0 +1,86 @@
+[
+  {
+    "id": "T-01",
+    "name": "Navigation links reach every section",
+    "result": "PASS",
+    "detail": "all 7 nav links reach their sections"
+  },
+  {
+    "id": "T-02",
+    "name": "Language switch updates text, <html lang>, title and URL",
+    "result": "PASS",
+    "detail": "kk:Еңлік Аман — ҚБТУ, «Ақпараттық жүйелер» студенті; ru:Енлик Аман — студентка КБТУ, «Информационные системы»; en:Yenglik Aman — Information Systems student at KBTU"
+  },
+  {
+    "id": "T-03",
+    "name": "Language choice persists (URL + localStorage)",
+    "result": "PASS",
+    "detail": "kk kept after reload and on URL without ?lang"
+  },
+  {
+    "id": "T-04",
+    "name": "UTF-8 and Kazakh-specific letters",
+    "result": "PASS",
+    "detail": "charset UTF-8; Kazakh letters rendered: әғқңөұүі"
+  },
+  {
+    "id": "T-05",
+    "name": "Translation completeness (same keys in all languages)",
+    "result": "PASS",
+    "detail": "kk, ru, en dictionaries have identical keys and list lengths"
+  },
+  {
+    "id": "T-06",
+    "name": "Responsive: no horizontal scroll at 1280/768/375 px",
+    "result": "PASS",
+    "detail": "desktop 1280px ok, tablet 768px ok, mobile 375px ok"
+  },
+  {
+    "id": "T-07",
+    "name": "Mobile menu",
+    "result": "PASS",
+    "detail": "menu opens, closes on link click and on Escape; aria-expanded updates"
+  },
+  {
+    "id": "T-08",
+    "name": "Form validation messages in 3 languages; input not rendered as HTML",
+    "result": "PASS",
+    "detail": "kk: 'Атыңызды енгізіңіз (2–80 таңба).' | ru: 'Введите имя (от 2 до 80 символов).' | en: 'Please enter your name (2–80 characters).'"
+  },
+  {
+    "id": "T-09",
+    "name": "Links and assets",
+    "result": "PASS",
+    "detail": "internal anchors resolve; assets return 200; external links use rel=noopener"
+  },
+  {
+    "id": "T-10",
+    "name": "Accessibility basics (headings, labels, keyboard)",
+    "result": "PASS",
+    "detail": "one h1; labels for all fields; skip-link is first Tab stop; imgs have alt"
+  },
+  {
+    "id": "T-11",
+    "name": "Colour contrast WCAG AA",
+    "result": "PASS",
+    "detail": "text 15.0:1, muted 6.3:1, button 5.7:1"
+  },
+  {
+    "id": "T-12",
+    "name": "Error handling: unknown page",
+    "result": "PASS",
+    "detail": "unknown URL returns status 404 (custom 404.html is served by Apache via .htaccess on the host)"
+  },
+  {
+    "id": "T-13",
+    "name": "Graceful degradation without JavaScript",
+    "result": "PASS",
+    "detail": "content readable in English with notice when JS is off"
+  },
+  {
+    "id": "T-14",
+    "name": "No console errors",
+    "result": "PASS",
+    "detail": "no JS/console errors before the intentional 404 request in T-12"
+  }
+]

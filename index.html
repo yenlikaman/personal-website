@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yenglik Aman — Information Systems student at KBTU</title>
+  <meta name="description" content="Personal website of Yenglik Aman, 3rd-year Information Systems student at KBTU.">
+  <meta name="robots" content="index, follow">
+  <link rel="alternate" hreflang="kk" href="https://yenlikaman134.infinityfreeapp.com/?lang=kk">
+  <link rel="alternate" hreflang="ru" href="https://yenlikaman134.infinityfreeapp.com/?lang=ru">
+  <link rel="alternate" hreflang="en" href="https://yenlikaman134.infinityfreeapp.com/?lang=en">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <script defer src="js/i18n.js?v=5"></script>
+  <script defer src="js/main.js?v=5"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" data-i18n="brand">Yenglik Aman</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="visually-hidden" data-i18n="menu">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#courses" data-i18n="nav.courses">Courses</a></li>
+          <li><a href="#achievements" data-i18n="nav.achievements">Achievements</a></li>
+          <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="langGroup">
+        <button type="button" data-lang="kk" lang="kk" aria-pressed="false">ҚАЗ</button>
+        <button type="button" data-lang="ru" lang="ru" aria-pressed="false">РУС</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false">ENG</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="home" class="hero wrap">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Kazakh-British Technical University · Almaty</span></p>
+        <h1 data-i18n="hero.title">Hi, I'm Yenglik.</h1>
+        <p class="lead" data-i18n="hero.lead">I'm a third-year Information Systems student at KBTU, and I want to become a data analyst.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects" data-i18n="hero.cta1">See my projects</a>
+          <a class="btn" href="#contact" data-i18n="hero.cta2">Get in touch</a>
+        </div>
+        <ul class="stats" data-list="hero.stats"></ul>
+        <p class="hero-langs" data-i18n="hero.langs">This site is available in Kazakh, Russian and English — use the switch at the top.</p>
+      </div>
+      <figure class="hero-photo">
+        <div class="photo-ring">
+          <img id="profile-photo" src="assets/photo.jpg" width="420" height="420" alt="Portrait of Yenglik Aman" data-i18n-alt="hero.photoAlt">
+          <span class="photo-fallback" aria-hidden="true">YA</span>
+        </div>
+        <figcaption class="badge" data-i18n="hero.badge">Future data analyst</figcaption>
+      </figure>
+    </section>
+
+    <section id="education" class="section wrap reveal" aria-labelledby="h-education">
+      <p class="kicker" aria-hidden="true">01</p>
+      <h2 id="h-education" data-i18n="education.title">Education</h2>
+      <ol class="timeline">
+        <li>
+          <span class="tl-date" data-i18n="education.kbtu.date">2024 — present</span>
+          <h3 data-i18n="education.kbtu.name">Kazakh-British Technical University (KBTU)</h3>
+          <p data-i18n="education.kbtu.desc">School of Information Technology and Engineering (SITE), Information Systems, 3rd year.</p>
+        </li>
+        <li>
+          <span class="tl-date" data-i18n="education.school.date">Until 2024</span>
+          <h3 data-i18n="education.school.name">School No. 39 named after Temirbek Kozhakeyev</h3>
+          <p data-i18n="education.school.desc">Merke, Zhambyl Region.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="courses" class="section wrap reveal" aria-labelledby="h-courses">
+      <p class="kicker" aria-hidden="true">02</p>
+      <h2 id="h-courses" data-i18n="courses.title">Courses at KBTU</h2>
+      <p class="section-intro" data-i18n="courses.intro">Subjects I have completed in my first two years, and the ones I am taking now.</p>
+      <h3 class="year-title" data-i18n="courses.y1">1st year · 2024–2025 · completed</h3>
+      <ul class="cards" data-list="courses.y1Items"></ul>
+      <h3 class="year-title" data-i18n="courses.y2">2nd year · 2025–2026 · completed</h3>
+      <ul class="cards" data-list="courses.y2Items"></ul>
+      <h3 class="year-title" data-i18n="courses.y3">3rd year · 2026–2027 · in progress</h3>
+      <ul class="cards" data-list="courses.y3Items"></ul>
+    </section>
+
+    <section id="achievements" class="section wrap reveal" aria-labelledby="h-achievements">
+      <p class="kicker" aria-hidden="true">03</p>
+      <h2 id="h-achievements" data-i18n="achievements.title">Achievements</h2>
+      <p class="section-intro" data-i18n="achievements.intro">Results I am proud of.</p>
+      <ul class="cards icon-cards icon-award" data-list="achievements.items"></ul>
+    </section>
+
+    <section id="activities" class="section wrap reveal" aria-labelledby="h-activities">
+      <p class="kicker" aria-hidden="true">04</p>
+      <h2 id="h-activities" data-i18n="activities.title">Beyond the classroom</h2>
+      <p class="section-intro" data-i18n="activities.intro">Work, projects and interests outside my courses.</p>
+      <ul class="cards icon-cards icon-people" data-list="activities.items"></ul>
+      <h3 class="sub-title" data-i18n="activities.hobbies">Hobbies and interests</h3>
+      <ul class="chips" data-list="activities.hobbyItems"></ul>
+    </section>
+
+    <section id="projects" class="section wrap reveal" aria-labelledby="h-projects">
+      <p class="kicker" aria-hidden="true">05</p>
+      <h2 id="h-projects" data-i18n="projects.title">Projects</h2>
+      <p class="section-intro" data-i18n="projects.intro">Study and personal projects.</p>
+      <ul class="cards" data-list="projects.items"></ul>
+    </section>
+
+    <section id="plans" class="section wrap reveal" aria-labelledby="h-plans">
+      <p class="kicker" aria-hidden="true">06</p>
+      <h2 id="h-plans" data-i18n="plans.title">Future plans</h2>
+      <p class="section-intro" data-i18n="plans.intro">Where I am heading.</p>
+      <ol class="steps" data-list="plans.items"></ol>
+    </section>
+
+    <section id="contact" class="section wrap reveal" aria-labelledby="h-contact">
+      <p class="kicker" aria-hidden="true">07</p>
+      <h2 id="h-contact" data-i18n="contact.title">Contact</h2>
+      <p data-i18n="contact.intro">The best way to reach me is by email. The form below only opens your own mail app — nothing is sent to or stored on this server.</p>
+      <ul class="links" data-list="contact.links"></ul>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="field">
+          <label for="cf-name" data-i18n="form.name">Your name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="cf-name-err">
+          <p class="error" id="cf-name-err" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="cf-msg" data-i18n="form.message">Message</label>
+          <textarea id="cf-msg" name="message" rows="5" maxlength="1000" required aria-describedby="cf-msg-err"></textarea>
+          <p class="error" id="cf-msg-err" aria-live="polite"></p>
+        </div>
+        <button class="btn btn-primary" type="submit" data-i18n="form.submit">Open in my email app</button>
+        <p class="form-status" id="cf-status" role="status"></p>
+      </form>
+
+      <div class="privacy" id="privacy">
+        <h3 data-i18n="privacy.title">Privacy statement</h3>
+        <p data-i18n="privacy.text">This website does not use cookies, analytics or third-party trackers. Your language choice is saved only in your own browser. I do not publish my phone number, home address, grades or documents here.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><span data-i18n="footer.text">Built as TSIS #01 for Software Engineering, KBTU.</span> <span>© 2026</span></p>
+      <p><a href="#home" data-i18n="footer.top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">JavaScript is turned off: the page is shown in English only. / JavaScript өшірулі: бет тек ағылшын тілінде көрсетіледі. / JavaScript отключён: страница показана только на английском.</p>
+  </noscript>
+</body>
+</html>

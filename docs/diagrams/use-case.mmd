@@ -1,0 +1,11 @@
+%% Use-case style flowchart (Mermaid) — Visitor interactions
+flowchart LR
+  V([Visitor]) --> UC1[Read introduction]
+  V --> UC2[Switch language kk / ru / en]
+  V --> UC3[Browse education, courses, activities]
+  V --> UC4[Open project / repository link]
+  V --> UC5[Send message via contact form]
+  UC5 -.includes.-> UC6[Validate input]
+  UC5 -.extends.-> UC7[Open own e-mail app - mailto]
+  O([Owner]) --> UC8[Edit content in js/i18n.js]
+  O --> UC9[Deploy to InfinityFree via File Manager / FTP]

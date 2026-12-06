@@ -1,0 +1,19 @@
+%% Component diagram — static site architecture
+flowchart TB
+  subgraph Host["InfinityFree (Apache, HTTPS)"]
+    HT[.htaccess<br/>HTTPS redirect, headers, 404]
+    IDX[index.html<br/>semantic structure, data-i18n keys]
+    E404[404.html]
+    subgraph Static
+      CSS[css/style.css<br/>tokens, responsive, dark mode]
+      I18N[js/i18n.js<br/>content: kk / ru / en]
+      MAIN[js/main.js<br/>LanguageManager, Renderer,<br/>MobileMenu, ScrollReveal, ContactForm]
+      FAV[assets/favicon.svg]
+    end
+  end
+  IDX --> CSS
+  IDX --> I18N
+  IDX --> MAIN
+  MAIN -->|reads| I18N
+  MAIN -->|stores language| LS[(Browser localStorage)]
+  MAIN -->|mailto:| MAIL[Visitor's e-mail app]
